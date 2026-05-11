@@ -1,4 +1,5 @@
-# AI Trading Advisor (Bootstrap)
+# MarketStock-g4
+# local-model for stock advice
 
 ## Local Setup
 1. Create venv: `python -m venv .venv`

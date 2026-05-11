@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.pytest_cache/
+
+# Virtual envs
+.venv/
+.venv_*/
+venv/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Databases and logs
+*.db
+*.db-journal
+logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
